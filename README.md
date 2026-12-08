@@ -15,18 +15,6 @@
 
 ---
 
-## 🔐 Default Access Credentials
-Modeled after standard internal dashboards (such as Paisa Bhai and IPMC tracker style):
-
-| Role | Username | Password | Notes |
-|---|---|---|---|
-| **Site Supervisor** | `SHARNU PATIL` | `02161301` | Default standard supervisor credentials |
-| **Administrator** | `ADMIN` | `admin123` | Secondary administrative credentials |
-
-*(A **"Quick Fill Demo"** button is also available on the login screen for instant one-click testing.)*
-
----
-
 ## ✨ Core Features & Highlights
 
 ### 1. 🛡️ Secure Authentication Gate
@@ -119,9 +107,7 @@ LabourWallah/
      ```bash
      npx serve .
      ```
-3. Sign in using:
-   * **Username:** `SHARNU PATIL`
-   * **Password:** `02161301`
+3. Sign in using your authorized site supervisor or administrator credentials.
 
 ---
 
